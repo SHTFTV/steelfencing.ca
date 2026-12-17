@@ -1,3 +1,4 @@
+import { LocalFenceProjects } from "../components/LocalFenceProjects";
 import { useEffect } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { Phone, MessageSquare, Star, ExternalLink, MapPin } from 'lucide-react';
@@ -67,6 +68,7 @@ export function LocationPage() {
           </div>
         </div>
       </section>
+      <LocalFenceProjects city={city.slug} />
 
       {/* Trust stats -- all real, sourced from lsfencingandmetalwork.com */}
       <section className="px-4 py-10 border-b border-neutral-800">
